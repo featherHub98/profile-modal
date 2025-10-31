@@ -1,5 +1,5 @@
 import react, { useEffect, useState } from "react";
-import {Button, Form, Card, Modal } from 'react-bootstrap';
+import {Button, Form, Card, Modal, Container } from 'react-bootstrap';
 import UseModal from "../Modal/Modal";
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './ContactUsPage.css';
@@ -31,7 +31,7 @@ const ContactUsPage = ()=>{
         }
 
         return (
-            <>
+            <Container>
             <Form onSubmit={handleSubmit}>
                 <Form.Group className="mb-3" controlId="formBasicName">
                     <Form.Label>Name</Form.Label>
@@ -82,7 +82,7 @@ const ContactUsPage = ()=>{
                 show={showModal} 
                 onHide={handleCloseModal} 
                 formData={formData} 
-            /> </>
+            /> </Container>
         );
     };
 
